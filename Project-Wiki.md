@@ -16,7 +16,7 @@
 
 ## Документация
 
-[Ссылка на ветвь документации](https://github.com/DOESNT-GAME/tmp/wiki/Project-Wiki)
+[Ссылка на ветвь документации](https://github.com/DOESNT-GAME/tmp/tree/documents)
 
 ## Ход работы:
 12.05.2025:
